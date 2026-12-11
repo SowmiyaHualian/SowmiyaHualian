@@ -2,7 +2,7 @@
 
 ![banner](./assets/banner_art.svg)
 
-# ⚓ Sowmiya (Sam) ⚓
+#  Sowmiya (Sam)
 ### Learning machine learning, properly this time 
 ### 機械学習を勉強中です！
 *Studying ML by day, pirate at heart* 
@@ -38,16 +38,16 @@ My capstone was about sorting web pages into groups, so it's easier to decide wh
 - 📂 [Have a look at the code](https://github.com/SowmiyaHualian/flyrank-capstone-archetype-clustering)
 
 ##  今 · now
-今、機械学習の本を読んでいます。少しずつ頑張ります 💪
+今、機械学習の本を読んでいます。少しずつ頑張ります 
 
-I'm reading *Hands-On Machine Learning* by Aurélien Géron 📖 One chapter at a time, then I'll build things with what I learn.
+I'm reading *Hands-On Machine Learning* by Aurélien Géron  one chapter at a time, then I'll build things with what I learn.
 
-## 🎨 作品 · projects
-Pythonで銀河を描きました ✨
+##  作品 · projects
+Pythonで銀河を描きました 
 
 -  [turtle-galaxy](https://github.com/SowmiyaHualian/turtle-galaxy): I drew a galaxy with Python's turtle, one dot at a time. It's fun to watch!
 
-## 🛠️ スキル · stack
+##  スキル · stack
 使っている技術です。
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
