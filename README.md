@@ -1,7 +1,8 @@
 <div align="center">
 
+![banner](./assets/banner_art.svg)
 
-#  Sowmiya (Sam) 
+# ⚓ Sowmiya (Sam) ⚓
 ### Learning machine learning, properly this time 
 ### 機械学習を勉強中です！
 *Studying ML by day, pirate at heart* 
@@ -12,7 +13,8 @@
 
 <img src="https://media1.tenor.com/m/hECZL5qEY3AAAAAd/luffy-hi.gif" width="280" alt="One Piece GIF saying hi">
 
-🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊
+</div>
+
 
 ## 自己紹介 · about
 はじめまして、サムです。インドのコインバトールに住んでいます。
@@ -35,13 +37,13 @@ My capstone was about sorting web pages into groups, so it's easier to decide wh
 - Gave each group an action (protect, rewrite or prune) with a plain reason why
 - 📂 [Have a look at the code](https://github.com/SowmiyaHualian/flyrank-capstone-archetype-clustering)
 
-## 今 · now
-今、機械学習の本を読んでいます。少しずつ頑張ります 
+##  今 · now
+今、機械学習の本を読んでいます。少しずつ頑張ります 💪
 
 I'm reading *Hands-On Machine Learning* by Aurélien Géron 📖 One chapter at a time, then I'll build things with what I learn.
 
-## 作品 · projects
-Pythonで銀河を描きました 
+## 🎨 作品 · projects
+Pythonで銀河を描きました ✨
 
 -  [turtle-galaxy](https://github.com/SowmiyaHualian/turtle-galaxy): I drew a galaxy with Python's turtle, one dot at a time. It's fun to watch!
 
@@ -54,18 +56,18 @@ Pythonで銀河を描きました
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
 
-## ☕ off the clock · 趣味
+##  off the clock · 趣味
 アニメが大好きです。特にワンピース！
 
 Usually watching anime (One Piece, obviously). Come say hi if you want to chat about ML, anime or Japanese!
 
-🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊🌊
 
 <div align="center">
 
 <img src="https://giffiles.alphacoders.com/350/35043.gif" width="280" alt="One Piece GIF">
+
 *読んでくれてありがとうございます！よろしくお願いします。*
+
 *またね! mata ne! See you on the next voyage* ⚓
 
 </div>
-
